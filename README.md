@@ -30,7 +30,3 @@ Le notebook réalise les étapes suivantes :
 3. **Analyse Statistique :** Estimation d'un modèle de régression linéaire (OLS) pour quantifier l'effet de chaque variable.
 4. **Visualisation :** Tableaux récapitulateurs des coefficients et du $R^2$.
 
-## 💻 Installation
-1. Clonez ce dépôt :
-   ```bash
-   git clone [https://github.com/votre-nom-utilisateur/nom-du-repo.git](https://github.com/votre-nom-utilisateur/nom-du-repo.git)
