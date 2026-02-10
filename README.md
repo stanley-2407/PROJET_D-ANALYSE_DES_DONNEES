@@ -1,5 +1,5 @@
 # PROJET_D-ANALYSE_DES_DONNEES
-# Analyse de la relation Diplôme–Revenu (Canada 2021) — Sprint 2
+# Analyse de la relation Diplôme–Revenu (Canada 2021)
 
 Ce projet explore l'impact du niveau de scolarité sur les revenus d'emploi au Canada en utilisant les données du recensement de 2021. L'étude analyse comment des facteurs socio-démographiques et professionnels influencent cette corrélation.
 
